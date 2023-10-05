@@ -2,4 +2,5 @@ name: react-layout-routered-tabs
 features:
   form: true
   css: true
+  terser: true
   app_library_enabled: true

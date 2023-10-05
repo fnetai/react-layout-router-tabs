@@ -4,7 +4,7 @@ targets:
     deploy:
       params:
         name: "@flownet/react-layout-routered-tabs"
-        version: 0.1.1
+        version: 0.1.2
     build:
-      id: 0tz_o7BvX067Q_wNJj0al_mx
-      ts: 1696523410815
+      id: fFTDz98p0_qfBl861dNlXE_c
+      ts: 1696523579016
