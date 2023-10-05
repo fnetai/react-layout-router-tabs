@@ -68,13 +68,14 @@ export default () => {
         const mesh = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), material);
         scene.add(mesh);
 
+        let animationId;
         const animate = () => {
-            requestAnimationFrame(animate);
+            animationId = requestAnimationFrame(animate);
             uniforms['time'].value = performance.now() / 1000;
             renderer.render(scene, camera);
         };
-
-        animate();
+        
+        animationId = animate();
 
         const updateClock = setInterval(() => {
             setCurrentTime(new Date().toLocaleTimeString());
@@ -89,8 +90,11 @@ export default () => {
         return () => {
             // renderer.domElement.remove();
             window.removeEventListener('resize', onWindowResize);
-            renderer.domElement.remove();
+            cancelAnimationFrame(animationId);
+            mesh.geometry.dispose();
+            mesh.material.dispose();
             renderer.dispose();
+            renderer.domElement.remove();
             clearInterval(updateClock);
         };
 

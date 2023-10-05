@@ -382,7 +382,12 @@ export default () => {
 
         return () => {
             window.removeEventListener('resize', onWindowResize);
+            document.removeEventListener('pointerdown', onPointerDown);
+            document.removeEventListener('pointerup', onPointerUp);
+            document.removeEventListener('pointermove', onPointerMove);
+
             renderer.domElement.remove();
+            renderer.dispose();
             guiRef.current.domElement.remove();
         };
 

@@ -348,6 +348,8 @@ function PeriodicTable() {
         return () => {
             window.removeEventListener('resize', onWindowResize);
             renderer.domElement.remove();
+            if(renderer.dispose)
+                renderer.dispose();
         };
     }, []);
 
