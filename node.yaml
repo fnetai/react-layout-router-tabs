@@ -3,4 +3,4 @@ features:
   form: true
   css: true
   terser: true
-  app_library_enabled: true
+  cli: false
