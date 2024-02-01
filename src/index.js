@@ -22,8 +22,14 @@ function RouteredTabs({ children }) {
 
   return (
     <React.Fragment>
-      <Paper sx={{ flexGrow: 1 }}>
-        <Tabs value={location.pathname} indicatorColor="primary" textColor="primary" centered>
+      <Paper square>
+        <Tabs value={location.pathname}
+          indicatorColor="primary"
+          textColor="primary"
+          variant="scrollable"
+          scrollButtons="auto"
+          centered
+        >
           {React.Children.map(children, (child) => (
             <Tab
               label={child.props.title || child.props.path.substring(1)}
