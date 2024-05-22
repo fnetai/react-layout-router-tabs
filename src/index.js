@@ -28,7 +28,6 @@ function RouteredTabs({ children }) {
           textColor="primary"
           variant="scrollable"
           scrollButtons="auto"
-          centered
         >
           {React.Children.map(children, (child) => (
             <Tab
