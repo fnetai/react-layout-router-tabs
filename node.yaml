@@ -1,8 +1,14 @@
 name: react-layout-routered-tabs
+
 npm::name: "@flownet/react-layout-routered-tabs"
+
 s::repo.url: https://gitlab.com/fnetai/react-layout-routered-tabs.git
 
 features:
   css: true
   cli: false
   terser: true
+  app: false
+
+  t::dev::app: true
+  t::dev::terser: false

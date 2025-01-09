@@ -5,11 +5,7 @@ import Tabs from '@mui/material/Tabs';
 
 import { HashRouter as Router, Routes, Route, Link, useLocation, useNavigate } from 'react-router-dom';
 
-function RouteredTab({ children }) {
-  return <>{children}</>;
-}
-
-function RouteredTabs({ children }) {
+function RouterTabsInternal({ children }) {
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -48,13 +44,18 @@ function RouteredTabs({ children }) {
   );
 }
 
-function RouterContainer(props) {
+function RouterTab({ children }) {
+  return <>{children}</>;
+}
+
+function RouterTabs(props) {
   return (
     <Router>
-      <RouteredTabs {...props} />
+      <RouterTabsInternal {...props} />
     </Router>
   );
 }
 
-export { RouterContainer as RouteredTabs, RouteredTab };
-export default null;
+export { RouterTabs, RouterTab };
+
+export default RouterTabs;

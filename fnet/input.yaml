@@ -1,0 +1,24 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+type: object
+properties:
+  children:
+    description: Elements representing individual tabs and their content.
+    type: array
+    items:
+      type: object
+      properties:
+        props:
+          type: object
+          properties:
+            title:
+              description: Title to be displayed on the tab. Defaults to the path if not provided.
+              type: string
+            path:
+              description: Path associated with the tab. Used for routing and displaying content.
+              type: string
+              format: uri
+          required:
+            - path
+    minItems: 1
+required:
+  - children
