@@ -1,18 +1,20 @@
-# @flownet/react-layout-routered-tabs
+# @fnet/react-layout-router-tabs
 
-This project, `@flownet/react-layout-routered-tabs`, provides a simple solution for integrating navigable tab components into a React application using React Router. The package leverages Material-UI components for a clean and responsive tabbed interface, allowing users to easily navigate between different views within a web application.
+## Introduction
+
+The `@fnet/react-layout-router-tabs` is a React component designed to simplify the creation of tabbed navigation layouts within applications. It leverages React's routing capabilities to provide a straightforward way to organize and switch between different views in your application, using tabs as the primary navigation mechanism. This project is especially useful for developers looking to integrate tabbed navigation with minimal setup effort, offering a seamless experience for end-users.
 
 ## How It Works
 
-The package features a `RouterTabs` component that manages a series of tabs. Each tab links to a different route defined by the user, and renders its corresponding content seamlessly within the application. The application starts at the first tab if a specific route isn't provided initially. By using the built-in routing capabilities, it offers smooth navigation between the different sections, maintaining state across different views.
+This project operates by combining Material-UI's Tabs and the React Router library to create a tabbed interface where each tab links to a different route in your application. The tabs are rendered dynamically based on the children passed to the `RouterTabs` component. Each tab corresponds to a `RouterTab` component that specifies its route path and content. When a tab is clicked, it navigates to the specified route and displays the associated content.
 
 ## Key Features
 
-- **Router-Integrated Tabs**: Uses `react-router-dom` to provide tabs that act as navigational links.
-- **Material-UI Components**: Utilizes Material-UI's `Paper`, `Tab`, and `Tabs` components for a consistent and stylish UI.
-- **Automatic Routing**: Automatically redirects to the first tab if the initial route is undefined, ensuring users are always directed to valid content.
-- **Flexible Tab Configuration**: Allows any child component to define its route and display title.
+- **Dynamic Tab Generation**: Automatically creates tabs based on the paths provided, minimizing manual setup.
+- **Integrated with React Router**: Utilizes React Router to handle route navigation, ensuring consistency with other routing components in your application.
+- **Material-UI Styling**: Employs Material-UI's styling and components to provide a polished, consistent user interface.
+- **Scrollable Tabs**: Supports scrollable tabs for ease of navigation when there are many tabs.
 
 ## Conclusion
 
-The `@flownet/react-layout-routered-tabs` package offers a straightforward way to implement tabbed navigation using React Router and Material-UI. It simplifies the development process by integrating routing and UI components, allowing developers to focus on creating engaging content rather than handling navigation intricacies.
+`@fnet/react-layout-router-tabs` offers a practical solution for developers needing to implement a tabbed navigation system within their React applications. It combines ease of use with efficient integration into the existing React Router ecosystem, making it a valuable tool for enhancing user navigation experiences with minimal configuration.
