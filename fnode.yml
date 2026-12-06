@@ -2,7 +2,7 @@ name: react-layout-router-tabs
 
 npm::name: "@fnet/react-layout-router-tabs"
 
-s::repo.url: https://gitlab.com/fnetai/react-layout-routered-tabs.git
+s::repo.url: https://github.com/fnetai/react-layout-router-tabs.git
 
 features:
   cli: false
